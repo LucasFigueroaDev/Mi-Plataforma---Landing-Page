@@ -5,68 +5,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="title" content="Mi Plataforma - Innovación y Soluciones Digitales">
+    <meta name="description" content="Descubre nuestra plataforma: desarrollo web, diseño UX/UI, consultoría en IA y ciberseguridad. Conecta, crea y transforma tus ideas.">
+    <meta name="keywords" content="plataforma digital, desarrollo web, UX, UI, IA, ciberseguridad, innovación, tecnología">
+    <meta name="author" content="Mi Plataforma">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-    <title>Mi plataforma</title>
+    <title>Landing Page</title>
 </head>
 
 <body>
-    <div class="page-content">
-        <nav>
+    <div class="page-container">
+        <nav class="navbar">
             <a href="./index.html" class="nav-logo">Mi plataforma</a>
             <ul class="nav-links" id="nav-links">
                 <li><a href="./html/services.html">Servicios</a></li>
-                <li><a href="#">Acerca de</a></li>
+                <li><a href="./html/about.html">Acerca de</a></li>
                 <li><a href="./html/contact.html">Contacto</a></li>
                 <li><a href="./html/login.html">Iniciar sesión</a></li>
                 <li><a href="./html/register.html">Registrarse</a></li>
             </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
         </nav>
-        <div class="hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-
-        <div class="main-content">
-            <main>
+        <div class="main-layout">
+            <main class="main-content">
                 <section class="hero-section">
                     <h1>Bienvenido a nuestra plataforma</h1>
                     <p>Explora un universo de posibilidades. Conéctate, crea y descubre lo que el futuro tiene para ti,
                         todo con un diseño y una experiencia inigualables.</p>
                     <a href="#" class="cta-button">Empezar ahora</a>
                 </section>
-
                 <section class="content-section">
                     <h2>Nuestros servicios</h2>
                     <p>Ofrecemos soluciones innovadoras para todas tus necesidades digitales. Desde desarrollo web y
                         diseño UX/UI hasta consultoría en IA y ciberseguridad. Estamos aquí para ayudarte a transformar
                         tus ideas en realidad.</p>
                 </section>
-
                 <section class="content-section">
                     <h2>Últimos proyectos</h2>
                     <p>Echa un vistazo a algunos de nuestros trabajos más recientes. Cada proyecto es un testimonio de
                         nuestra pasión por la excelencia y la innovación. Haz clic para ver los detalles y las historias
                         detrás de cada creación.</p>
                 </section>
+                <section class="content-section">
+                    <h2>Nuestro equipo</h2>
+                    <p>Detrás de cada proyecto hay un grupo de profesionales apasionados. Desarrolladores, diseñadores y
+                        especialistas en innovación trabajando juntos para ofrecerte lo mejor en cada paso del camino.
+                    </p>
+                </section>
+                <aside class="sidebar">
+                    <h3>Enlaces rápidos</h3>
+                    <ul class="sidebar-links">
+                        <li><a href="#">Últimas noticias</a></li>
+                        <li><a href="#">Eventos próximos</a></li>
+                        <li><a href="#">Preguntas frecuentes</a></li>
+                        <li><a href="#">Testimonios</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </aside>
             </main>
-
-            <aside>
-                <h3>Enlaces rápidos</h3>
-                <ul>
-                    <li><a href="#">Últimas noticias</a></li>
-                    <li><a href="#">Eventos próximos</a></li>
-                    <li><a href="#">Preguntas frecuentes</a></li>
-                    <li><a href="#">Testimonios</a></li>
-                    <li><a href="#">Blog</a></li>
-                </ul>
-            </aside>
         </div>
     </div>
-
-    <footer>
-        &copy; 2024 Mi plataforma. Todos los derechos reservados.
-    </footer>
+    <footer class="footer">&copy; 2024 Mi plataforma. Todos los derechos reservados.</footer>
     <script src="js/script.js"></script>
 </body>
 
