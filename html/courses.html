@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="title" content="Catálogo de Cursos - CodeMastery">
+    <meta name="description" content="12 cursos profesionales de desarrollo web, fullstack y arquitectura de software. Con roadmap detallado y mentorías incluidas.">
+    <meta name="keywords" content="cursos desarrollo, fullstack, react, node.js, arquitectura software">
+    <meta name="author" content="CodeMastery">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Catálogo de Cursos</title>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="../index.html" class="nav-logo">CodeMastery</a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="./courses.html">Cursos</a></li>
+            <li><a href="./about.html">Acerca de</a></li>
+            <li><a href="./contact.html">Contacto</a></li>
+            <li><a href="./login.html">Acceso</a></li>
+            <li><a href="./register.html" class="nav-cta">Inscribirse</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Catálogo de Cursos</h1>
+        <p>12 cursos profesionales diseñados por desarrolladores senior para llevarte a production-ready</p>
+    </header>
+
+    <section class="courses-catalog-page">
+        <div class="courses-catalog-container">
+            <!-- FILTROS -->
+            <div class="catalog-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="principiante">Principiante</button>
+                <button class="filter-btn" data-filter="intermedio">Intermedio</button>
+                <button class="filter-btn" data-filter="avanzado">Avanzado</button>
+            </div>
+
+            <!-- GRID DE CURSOS -->
+            <div class="catalog-grid">
+                <!-- NIVEL PRINCIPIANTE -->
+                <div class="catalog-card" data-level="principiante">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Principiante</span>
+                        <span class="catalog-duration">30 horas</span>
+                    </div>
+                    <h3>Fundamentos de programación</h3>
+                    <p class="catalog-description">La base sólida para cualquier desarrollador. Conceptos, lógica y algoritmos fundamentales.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>Variables, tipos de datos y operadores</li>
+                            <li>Control de flujo (if/else, loops)</li>
+                            <li>Funciones y alcance</li>
+                            <li>Estructuras de datos (arrays, objetos)</li>
+                            <li>Debugging y buenas prácticas</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Ana Martínez</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="principiante">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Principiante</span>
+                        <span class="catalog-duration">40 horas</span>
+                    </div>
+                    <h3>HTML5 & CSS3 Moderno</h3>
+                    <p class="catalog-description">Fundamentos del web. Semántica, responsive design y animaciones modernas.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>HTML5 semántico y accesibilidad</li>
+                            <li>CSS3: selectors, box model, cascade</li>
+                            <li>Flexbox y Grid layout</li>
+                            <li>Responsive design y mobile-first</li>
+                            <li>Animaciones y transiciones</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Diego Ramírez</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="principiante">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Principiante</span>
+                        <span class="catalog-duration">35 horas</span>
+                    </div>
+                    <h3>JavaScript Esencial</h3>
+                    <p class="catalog-description">Domina JS desde cero. DOM, eventos, async y orientación a objetos.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>Sintaxis y tipos de datos</li>
+                            <li>Manipulación del DOM</li>
+                            <li>Event listeners y manejo de eventos</li>
+                            <li>Asincronía: callbacks, promises, async/await</li>
+                            <li>Objetos y prototype</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Roberto Silva</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <!-- NIVEL INTERMEDIO -->
+                <div class="catalog-card" data-level="intermedio">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Intermedio</span>
+                        <span class="catalog-duration">40 horas</span>
+                    </div>
+                    <h3>React para principiantes</h3>
+                    <p class="catalog-description">Construye interfaces dinámicas. Componentes, hooks y state management.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>Componentes funcionales y JSX</li>
+                            <li>Hooks: useState, useEffect, useContext</li>
+                            <li>Props y lifting state</li>
+                            <li>Manejo de formularios</li>
+                            <li>Proyecto capstone: app completa</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Juan García</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="intermedio">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Intermedio</span>
+                        <span class="catalog-duration">50 horas</span>
+                    </div>
+                    <h3>Diseño UX/UI avanzado</h3>
+                    <p class="catalog-description">Diseño profesional. Figma, design thinking, prototipos y research.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>Principios de UX/UI y psicología del usuario</li>
+                            <li>Figma: componentes, design systems</li>
+                            <li>Design thinking y research de usuarios</li>
+                            <li>Prototipado y user testing</li>
+                            <li>Portfolio de 3 proyectos reales</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por María López</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="intermedio">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Intermedio</span>
+                        <span class="catalog-duration">60 horas</span>
+                    </div>
+                    <h3>Full Stack con MERN</h3>
+                    <p class="catalog-description">Conviértete en fullstack. Frontend a backend en un stack profesional.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>MongoDB: modelado y queries</li>
+                            <li>Express: rutas, middleware, APIs REST</li>
+                            <li>React: integración con backend</li>
+                            <li>Node.js: autenticación y seguridad</li>
+                            <li>Deployment a producción</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Pedro Sánchez</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="intermedio">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Intermedio</span>
+                        <span class="catalog-duration">35 horas</span>
+                    </div>
+                    <h3>TypeScript Avanzado</h3>
+                    <p class="catalog-description">Tipo seguridad en proyectos grandes. Generics, decorators y patrones.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>Sistema de tipos: interfaces y types</li>
+                            <li>Genéricos y tipos complejos</li>
+                            <li>Decorators y metaprogramming</li>
+                            <li>Patrones de diseño con TS</li>
+                            <li>Integración en proyectos React/Node</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Sofía Gómez</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <!-- NIVEL AVANZADO -->
+                <div class="catalog-card" data-level="avanzado">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Avanzado</span>
+                        <span class="catalog-duration">55 horas</span>
+                    </div>
+                    <h3>Node.js y arquitectura backend</h3>
+                    <p class="catalog-description">Servidores escalables. APIs profesionales, autenticación y deployment.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>Express avanzado: middlewares, validación</li>
+                            <li>Bases de datos: SQL y NoSQL</li>
+                            <li>Autenticación: JWT, OAuth, sessions</li>
+                            <li>Testing y debugging</li>
+                            <li>Deployment: Docker, CI/CD, producción</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Carlos Ruiz</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="avanzado">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Avanzado</span>
+                        <span class="catalog-duration">40 horas</span>
+                    </div>
+                    <h3>Accesibilidad web (WCAG)</h3>
+                    <p class="catalog-description">Experiencias inclusivas. WCAG 2.1, ARIA, testing y auditoría.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>WCAG 2.1: estándares e implementación</li>
+                            <li>ARIA: roles, atributos, live regions</li>
+                            <li>Testing: lectores de pantalla, teclado</li>
+                            <li>Auditoría de accesibilidad</li>
+                            <li>Certificación de A11y</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Laura Fernández</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="avanzado">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Avanzado</span>
+                        <span class="catalog-duration">45 horas</span>
+                    </div>
+                    <h3>Performance & Optimización</h3>
+                    <p class="catalog-description">Optimiza aplicaciones. Bundling, caching, métricas web y monitoreo.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>Web vitals: LCP, FID, CLS</li>
+                            <li>Code splitting y bundling</li>
+                            <li>Caching y CDN</li>
+                            <li>Lazy loading e image optimization</li>
+                            <li>Monitoring y alertas en producción</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Tomás García</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+
+                <div class="catalog-card" data-level="avanzado">
+                    <div class="catalog-header">
+                        <span class="catalog-level">Avanzado</span>
+                        <span class="catalog-duration">50 horas</span>
+                    </div>
+                    <h3>Arquitectura de Software</h3>
+                    <p class="catalog-description">Diseña sistemas escalables. Patrones, microservicios, SOLID, clean code.</p>
+                    <div class="catalog-roadmap">
+                        <h4>Contenido del curso:</h4>
+                        <ul>
+                            <li>SOLID principles y design patterns</li>
+                            <li>Arquitectura limpia (clean architecture)</li>
+                            <li>Microservicios y monolitos</li>
+                            <li>Escalabilidad y distribuidos</li>
+                            <li>Case studies de arquitecturas reales</li>
+                        </ul>
+                    </div>
+                    <div class="catalog-instructor">
+                        <span>Por Martín López</span>
+                    </div>
+                    <a href="#" class="btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Explorar curso</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Selecciona tu curso y comienza hoy</h2>
+        <p>Acceso de por vida, certificaciones reconocidas y mentorías de desarrolladores senior</p>
+        <a href="./register.html" class="btn-primary">Crear cuenta gratis</a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>CodeMastery</h4>
+                <p>Plataforma de cursos para dominar desarrollo web y arquitectura de software.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Cursos</h4>
+                <ul>
+                    <li><a href="./courses.html">Todos los cursos</a></li>
+                    <li><a href="./courses.html">Por nivel</a></li>
+                    <li><a href="#">Nuevos</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Compañía</h4>
+                <ul>
+                    <li><a href="./about.html">Acerca de</a></li>
+                    <li><a href="./contact.html">Contacto</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CodeMastery. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        // FILTROS DE CURSOS
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const filter = this.getAttribute('data-filter');
+
+                // Actualizar botón activo
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                // Filtrar cursos
+                document.querySelectorAll('.catalog-card').forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-level') === filter) {
+                        card.style.display = '';
+                        card.style.animation = 'fadeIn 0.3s ease-in-out';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
