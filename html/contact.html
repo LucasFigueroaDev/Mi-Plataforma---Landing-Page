@@ -5,68 +5,123 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <meta name="title" content="Mi Plataforma - Innovación y Soluciones Digitales">
-    <meta name="description" content="Descubre nuestra plataforma: desarrollo web, diseño UX/UI, consultoría en IA y ciberseguridad. Conecta, crea y transforma tus ideas.">
-    <meta name="keywords" content="plataforma digital, desarrollo web, UX, UI, IA, ciberseguridad, innovación, tecnología">
-    <meta name="author" content="Mi Plataforma">
+    <meta name="title" content="Contacto - LearnHub">
+    <meta name="description" content="Ponte en contacto con nuestro equipo para preguntas sobre cursos o soporte.">
+    <meta name="keywords" content="contacto, consulta, información, formulario, soporte">
+    <meta name="author" content="LearnHub">
     <meta name="robots" content="index, follow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
-    <title>Contact - Landing Page</title>
+    <title>Contacto</title>
 </head>
 
 <body>
-    <div class="page-container">
-        <nav class="navbar">
-            <a href="../index.html" class="nav-logo">Mi plataforma</a>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="./services.html">Servicios</a></li>
-                <li><a href="./about.html">Acerca de</a></li>
-                <li><a href="./contact.html">Contacto</a></li>
-                <li><a href="./login.html">Iniciar sesión</a></li>
-                <li><a href="./register.html">Registrarse</a></li>
-            </ul>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
-        <section class="section-contact">
-            <div class="content">
-                <h1>Contacto</h1>
-                <p>¿Tenés dudas o querés más información? Completa el formulario y nos pondremos en contacto contigo.</p>
-            </div>
-            <div class="form-center">
-                <div class="form-container">
-                    <div class="logo-placeholder">📩</div>
-                    <form action="#" method="POST">
-                        <div class="form-group">
-                            <label for="nombre">Nombre</label>
-                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Correo electrónico</label>
-                            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="mensaje">Mensaje</label>
-                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí tu mensaje..."
-                                required></textarea>
-                        </div>
-                        <button type="submit">Enviar</button>
-                    </form>
-                    <div class="link">
-                        <a href="../index.html">Volver al inicio</a>
+    <nav class="navbar">
+        <a href="../index.html" class="nav-logo">LearnHub</a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="./services.html">Cursos</a></li>
+            <li><a href="./about.html">Acerca de</a></li>
+            <li><a href="./contact.html">Contacto</a></li>
+            <li><a href="./login.html">Acceso</a></li>
+            <li><a href="./register.html" class="nav-cta">Inscribirse</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Ponte en contacto</h1>
+        <p>¿Preguntas sobre cursos o tienes feedback? Estamos aquí para ayudarte</p>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2>Hablemos</h2>
+                <p>Nuestro equipo responde todas las preguntas dentro de 24 horas. Completa el formulario y nos comunicaremos pronto.</p>
+
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <h4>Email</h4>
+                        <a href="mailto:hello@learnhub.com">hello@learnhub.com</a>
+                    </div>
+                    <div class="contact-method">
+                        <h4>Soporte</h4>
+                        <a href="mailto:support@learnhub.com">support@learnhub.com</a>
+                    </div>
+                    <div class="contact-method">
+                        <h4>Ubicación</h4>
+                        <p>Argentina, Latinoamérica</p>
                     </div>
                 </div>
             </div>
-        </section>
-        <footer class="footer">&copy; 2024 Mi plataforma. Todos los derechos reservados.</footer>
-        <script src="../js/script.js"></script>
+
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="asunto">Asunto</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">Selecciona un asunto</option>
+                        <option value="pregunta_curso">Pregunta sobre un curso</option>
+                        <option value="certificado">Certificado</option>
+                        <option value="facturacion">Facturación</option>
+                        <option value="tecnico">Problema técnico</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Cuéntanos más</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describe tu consulta detalladamente..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>LearnHub</h4>
+                <p>Plataforma de educación digital para aprender habilidades del futuro.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Cursos</h4>
+                <ul>
+                    <li><a href="./services.html">Todos los cursos</a></li>
+                    <li><a href="#">Categorías</a></li>
+                    <li><a href="#">Favoritos</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Compañía</h4>
+                <ul>
+                    <li><a href="./about.html">Acerca de</a></li>
+                    <li><a href="./contact.html">Contacto</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LearnHub. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
 </body>
 
 </html>

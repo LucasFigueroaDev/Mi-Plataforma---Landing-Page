@@ -5,59 +5,175 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <meta name="title" content="Mi Plataforma - Innovación y Soluciones Digitales">
-    <meta name="description" content="Descubre nuestra plataforma: desarrollo web, diseño UX/UI, consultoría en IA y ciberseguridad. Conecta, crea y transforma tus ideas.">
-    <meta name="keywords" content="plataforma digital, desarrollo web, UX, UI, IA, ciberseguridad, innovación, tecnología">
-    <meta name="author" content="Mi Plataforma">
+    <meta name="title" content="Cursos - LearnHub">
+    <meta name="description" content="Explora nuestro catálogo de cursos online sobre programación, diseño y desarrollo digital.">
+    <meta name="keywords" content="cursos, programación, diseño, desarrollo web, aprendizaje online">
+    <meta name="author" content="LearnHub">
     <meta name="robots" content="index, follow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
-    <title>Services - Landing Page</title>
+    <title>Catálogo de Cursos</title>
 </head>
 
 <body>
-    <div class="page-container">
-        <nav class="navbar">
-            <a href="../index.html" class="nav-logo">Mi plataforma</a>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="./services.html">Servicios</a></li>
-                <li><a href="./about.html">Acerca de</a></li>
-                <li><a href="./contact.html">Contacto</a></li>
-                <li><a href="./login.html">Iniciar sesión</a></li>
-                <li><a href="./register.html">Registrarse</a></li>
-            </ul>
-            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
-        </nav>
+    <nav class="navbar">
+        <a href="../index.html" class="nav-logo">LearnHub</a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="./services.html">Cursos</a></li>
+            <li><a href="./about.html">Acerca de</a></li>
+            <li><a href="./contact.html">Contacto</a></li>
+            <li><a href="./login.html">Acceso</a></li>
+            <li><a href="./register.html" class="nav-cta">Inscribirse</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
 
-        <section class="section-services">
-            <div class="services-content">
-                <h1>Nuestros Servicios</h1>
-                <p>Ofrecemos soluciones profesionales adaptadas a tus necesidades, combinando calidad, innovación y
-                    compromiso.</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <h3>Diseño Web</h3>
-                    <p>Creación de páginas web modernas, responsivas y optimizadas para cualquier dispositivo.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Desarrollo de Apps</h3>
-                    <p>Aplicaciones móviles y web con experiencia de usuario intuitiva y rendimiento óptimo.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Marketing Digital</h3>
-                    <p>Estrategias personalizadas para aumentar tu presencia online y atraer más clientes.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Consultoría</h3>
-                    <p>Asesoramiento profesional para optimizar tus procesos y mejorar resultados.</p>
+    <header class="page-header">
+        <h1>Todos nuestros cursos</h1>
+        <p>Accede a educación digital de calidad en tu propio ritmo</p>
+    </header>
+
+    <section class="courses">
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Principiante</div>
+                <h3>HTML y CSS desde cero</h3>
+                <p>Aprende los fundamentos del desarrollo web. Estructura semántica, estilos responsivos y mejores prácticas.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Juan García</span>
+                    <a href="#" class="course-link">Ver →</a>
                 </div>
             </div>
-        </section>
-    </div>
-    <footer class="footer">&copy; 2024 Mi plataforma. Todos los derechos reservados.</footer>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Principiante</div>
+                <h3>JavaScript Esencial</h3>
+                <p>Domina la programación interactiva. Variables, funciones, objetos, eventos y DOM manipulation.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por María López</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Intermedio</div>
+                <h3>React para principiantes</h3>
+                <p>Aprende React desde cero. Componentes, hooks, state management y construcción de aplicaciones reales.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Carlos Ruiz</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Intermedio</div>
+                <h3>Diseño UX/UI con Figma</h3>
+                <p>Crea experiencias visuales impactantes. Prototipado, componentes, design systems y testing.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Ana Martínez</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Intermedio</div>
+                <h3>Node.js Fundamentals</h3>
+                <p>Conviértete en desarrollador backend. Servidores, APIs REST, middlewares y autenticación.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Pedro Sánchez</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Intermedio</div>
+                <h3>Bases de datos SQL</h3>
+                <p>Domina el almacenamiento de datos. Diseño relacional, queries, normalización y optimización.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Laura Fernández</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Avanzado</div>
+                <h3>Full Stack MERN</h3>
+                <p>Proyecto completo. MongoDB, Express, React y Node en un proyecto real de ecommerce.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Juan García</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Avanzado</div>
+                <h3>TypeScript Avanzado</h3>
+                <p>Escribe código más robusto. Tipos complejos, generics, decoradores y patrones avanzados.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Roberto García</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image"></div>
+                <div class="course-level">Avanzado</div>
+                <h3>Accesibilidad Web</h3>
+                <p>Crea experiencias inclusivas. WCAG, ARIA, testing y mejores prácticas de a11y.</p>
+                <div class="course-footer">
+                    <span class="course-instructor">Por Sofía Mendez</span>
+                    <a href="#" class="course-link">Ver →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Listo para aprender</h2>
+        <p>Elige un curso, establece tu ritmo y domina nuevas habilidades</p>
+        <a href="./register.html" class="btn-primary">Crear cuenta gratis</a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>LearnHub</h4>
+                <p>Plataforma de educación digital para aprender habilidades del futuro.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Cursos</h4>
+                <ul>
+                    <li><a href="./services.html">Todos los cursos</a></li>
+                    <li><a href="#">Categorías</a></li>
+                    <li><a href="#">Favoritos</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Compañía</h4>
+                <ul>
+                    <li><a href="./about.html">Acerca de</a></li>
+                    <li><a href="./contact.html">Contacto</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LearnHub. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
     <script src="../js/script.js"></script>
 </body>
 
