@@ -28,7 +28,7 @@
     --spacing-4xl: 64px;
 
     /* Typography */
-    --font-family-base: "Inter", sans-serif;
+    --font-family-base: "IBM Plex Sans", sans-serif;
     --font-family-display: "Syne", sans-serif;
     --font-size-xs: 12px;
     --font-size-sm: 14px;
@@ -413,11 +413,12 @@ a {
 }
 
 .service-icon {
-    font-family: var(--font-family-display);
-    font-size: var(--font-size-2xl);
-    font-weight: 700;
+    width: 48px;
+    height: 48px;
     color: var(--color-primary);
     margin-bottom: var(--spacing-lg);
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .service-card h3 {
