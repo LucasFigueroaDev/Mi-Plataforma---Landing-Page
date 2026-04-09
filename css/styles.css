@@ -452,6 +452,7 @@ a {
     transition: var(--transition-base);
     display: flex;
     flex-direction: column;
+    position: relative;
 }
 
 .course-card:hover {
