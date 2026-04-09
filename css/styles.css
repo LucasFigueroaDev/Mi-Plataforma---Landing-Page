@@ -530,6 +530,70 @@ a {
 }
 
 /* ========================
+   BENEFITS
+======================== */
+.benefits {
+    padding: var(--spacing-4xl) var(--spacing-3xl);
+    background: var(--color-gray-50);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-2xl);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.benefit-card {
+    background: var(--color-light);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-2xl);
+    transition: var(--transition-base);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.benefit-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+}
+
+.benefit-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary);
+    color: var(--color-light);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-lg);
+    flex-shrink: 0;
+}
+
+.benefit-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.benefit-card h3 {
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-md);
+    font-size: var(--font-size-lg);
+}
+
+.benefit-card p {
+    color: var(--color-text-light);
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
+}
+
+/* ========================
    PRICING
 ======================== */
 .pricing {
@@ -1429,6 +1493,7 @@ a {
     .projects,
     .courses,
     .courses-catalog,
+    .benefits,
     .pricing,
     .cta-section,
     .about-intro,
@@ -1455,6 +1520,7 @@ a {
     .projects-grid,
     .courses-grid,
     .catalog-grid,
+    .benefits-grid,
     .values-grid,
     .team-grid,
     .testimonials-grid {
